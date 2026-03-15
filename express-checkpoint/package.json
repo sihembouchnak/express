@@ -1,0 +1,17 @@
+{
+  "name": "express-checkpoint",
+  "version": "1.0.0",
+  "description": "Express routing checkpoint for GOMYCODE - Pages with business hours restriction",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["express", "ejs", "routing"],
+  "author": "Sihem Bouchnak",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.0"
+  }
+}
